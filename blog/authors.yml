@@ -2,9 +2,12 @@ mcenahle:
   name: mcenahle
   title: A student web dev.
   url: https://hi.mcenahle.page
+  email: hi@mcenahle.page
   image_url: https://github.com/mcenahle.png
   page:
     permalink: "/mcenahle/"
   socials:
     x: mcenahle
     github: mcenahle
+    email: hi@mcenahle.page
+    newsletter: https://hi.mcenahle.page
