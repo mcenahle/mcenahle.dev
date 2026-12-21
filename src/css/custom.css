@@ -33,7 +33,8 @@
   background: linear-gradient(135deg, #8ff494 0%, #6a0bbd 100%);
 }
 
-a:focus {
+a:focus,
+button:focus {
   outline: 0.25rem solid var(--ifm-color-primary-dark);
   outline-offset: 0;
 }
