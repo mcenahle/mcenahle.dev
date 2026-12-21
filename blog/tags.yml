@@ -1,19 +1,29 @@
-facebook:
-  label: Facebook
-  permalink: /facebook
-  description: Facebook tag description
+网站建设:
+  label: 网站建设
+  permalink: /site-dev/
+  description: Site development tag description
 
-hello:
-  label: Hello
-  permalink: /hello
-  description: Hello tag description
+静态化:
+  label: 静态化
+  permalink: /staticization/
+  description: Staticization tag description
 
-docusaurus:
-  label: Docusaurus
-  permalink: /docusaurus
-  description: Docusaurus tag description
+搬迁校区:
+  label: 搬迁校区
+  permalink: /relocating-campus/
+  description: Relocating campus tag description
 
-hola:
-  label: Hola
-  permalink: /hola
-  description: Hola tag description
+活动:
+  label: 活动
+  permalink: /activity/
+  description: Activity tag description
+
+博客:
+  label: 博客
+  permalink: /blog/
+  description: Blog tag description
+
+统计:
+  label: 统计
+  permalink: /status/
+  description: Blog tag description
