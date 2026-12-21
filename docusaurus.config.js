@@ -53,6 +53,7 @@ const config = {
           routeBasePath: "/",
         },
         blog: {
+          routeBasePath: "posts",
           showReadingTime: true,
           feedOptions: {
             type: ["rss", "atom"],
@@ -94,7 +95,7 @@ const config = {
             position: "left",
             label: "Tutorial",
           },
-          { to: "/blog", label: "Blog", position: "left" },
+          { to: "/posts/", label: "开发博客", position: "left" },
           {
             href: "https://github.com/mcenahle",
             label: "GitHub",
