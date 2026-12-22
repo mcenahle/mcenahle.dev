@@ -89,12 +89,13 @@ const config = {
           src: "favicon.svg",
         },
         items: [
-          {
+          /* {
             type: "docSidebar",
             sidebarId: "tutorialSidebar",
             position: "left",
-            label: "Tutorial",
-          },
+            label: "关于我",
+          }, */
+          { to: "/my/", label: "关于我", position: "left" },
           { to: "/posts/", label: "开发博客", position: "left" },
           {
             href: "https://github.com/mcenahle",
