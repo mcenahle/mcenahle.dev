@@ -1,43 +1,50 @@
-import clsx from 'clsx';
-import Heading from '@theme/Heading';
-import styles from './styles.module.css';
+import clsx from "clsx";
+import Heading from "@theme/Heading";
+import styles from "./styles.module.css";
 
 const FeatureList = [
   {
-    title: 'Easy to Use',
-    Svg: require('@site/static/img/undraw_docusaurus_mountain.svg').default,
+    title: "我是谁？",
+    Svg: require("@site/static/img/hero-1.svg").default,
     description: (
-      <>
-        Docusaurus was designed from the ground up to be easily installed and
-        used to get your website up and running quickly.
-      </>
+      <p>
+        我是 mcenahle，喜欢代码生活，更喜欢开源软件，例如 Blender。我的电脑上的
+        vscode 发出的提交都会附带 SSH Key。
+      </p>
     ),
   },
   {
-    title: 'Focus on What Matters',
-    Svg: require('@site/static/img/undraw_docusaurus_tree.svg').default,
+    title: "建模、设计和代码的结合",
+    Svg: require("@site/static/img/hero-2.svg").default,
     description: (
-      <>
-        Docusaurus lets you focus on your docs, and we&apos;ll do the chores. Go
-        ahead and move your docs into the <code>docs</code> directory.
-      </>
+      <p>
+        建模和设计：Blender、Photoshop、Illustrator；影视：Premiere Pro、After
+        Effects；代码：GitHub、html、css、JavaScript、Python、markdown、pnpm。
+      </p>
     ),
   },
   {
-    title: 'Powered by React',
-    Svg: require('@site/static/img/undraw_docusaurus_react.svg').default,
+    title: "我的 vibe coding 思想",
+    Svg: require("@site/static/img/hero-3.svg").default,
     description: (
-      <>
-        Extend or customize your website layout by reusing React. Docusaurus can
-        be extended while reusing the same header and footer.
-      </>
+      <p>
+        计算机代码应该绝大部分由人编写并运行。AI
+        可以参与到项目之中，但归根到底还得是人的项目，而不是 AI 的项目。
+      </p>
+    ),
+  },
+  {
+    title: "最爱的计算机——网页前端和 Windows",
+    Svg: require("@site/static/img/hero-4.svg").default,
+    description: (
+      <p>网站建设：Cloudflare；操作系统和软件：Windows、VS Code。</p>
     ),
   },
 ];
 
-function Feature({Svg, title, description}) {
+function Feature({ Svg, title, description }) {
   return (
-    <div className={clsx('col col--4')}>
+    <div className={clsx("col col--6")}>
       <div className="text--center">
         <Svg className={styles.featureSvg} role="img" />
       </div>
