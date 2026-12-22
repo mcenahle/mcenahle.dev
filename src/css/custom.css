@@ -29,6 +29,30 @@
   --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
 }
 
+:is(.markdown a, .markdown a[href*="://"], .markdown a[target="_blank"]) {
+  text-decoration: underline;
+}
+
+.hash-link {
+  text-decoration: none !important;
+}
+
+:is(.markdown a[href*="://"], .markdown a[target="_blank"])::after {
+  --icon: url("data:image/svg+xml,%3Csvg xmlns='http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='black' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M10 5H9a4 4 0 0 0-4 4v6a4 4 0 0 0 4 4h6a4 4 0 0 0 4-4v-1M15 4h5v5m0-5l-7 7'%2F%3E%3C%2Fsvg%3E");
+  content: "";
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  margin-left: 4px;
+  vertical-align: -1px;
+  background-color: currentColor;
+  mask-image: var(--icon);
+  mask-repeat: no-repeat;
+  mask-position: center;
+  mask-size: contain;
+  flex-shrink: 0;
+}
+
 .hero--primary {
   background: linear-gradient(135deg, #8ff494 0%, #6a0bbd 100%);
 }
