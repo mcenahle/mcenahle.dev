@@ -84,3 +84,7 @@ button:focus {
 .thin-scrollbar {
   padding-right: 16px;
 }
+
+.tabs__item {
+  margin-top: 4px;
+}
