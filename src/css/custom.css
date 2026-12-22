@@ -33,6 +33,10 @@
   background: linear-gradient(135deg, #8ff494 0%, #6a0bbd 100%);
 }
 
+.hero__title {
+  font-size: clamp(1.8rem, 7vw, 3rem);
+}
+
 a:focus,
 button:focus {
   outline: 0.25rem solid var(--ifm-color-primary-dark);
