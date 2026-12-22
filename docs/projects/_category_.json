@@ -1,0 +1,9 @@
+{
+  "label": "作品展示",
+  "position": 2,
+  "link": {
+    "slug": "/projects/",
+    "type": "generated-index",
+    "description": "使用 Blender 和 Illustrator 制作的一些作品。"
+  }
+}
