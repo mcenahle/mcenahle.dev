@@ -16,9 +16,15 @@ function HomepageHeader() {
           {siteConfig.title}
         </Heading>
         <p className="hero__subtitle">{siteConfig.tagline}</p>
-        <div className={styles.buttons}>
-          <Link className="button button--secondary button--lg" to="/intro/">
-            Docusaurus Tutorial - 5min ⏱️
+        <div className={styles.buttons} class="hero-buttons">
+          <Link className="button button--primary button--lg" to="/my/">
+            查看我的个人介绍页
+          </Link>
+          <Link
+            className="button button--secondary button--lg"
+            to="/my-vibe-coding/"
+          >
+            我的 vibe coding 思想
           </Link>
         </div>
       </div>
