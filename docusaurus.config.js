@@ -96,6 +96,7 @@ const config = {
             label: "关于我",
           }, */
           { to: "/my/", label: "关于我", position: "left" },
+          { to: "/projects/", label: "作品展示", position: "left" },
           { to: "/posts/", label: "开发博客", position: "left" },
           {
             href: "https://github.com/mcenahle",
