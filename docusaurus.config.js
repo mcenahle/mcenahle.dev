@@ -105,8 +105,8 @@ const config = {
           { to: "/signature/", label: "SSH Key", position: "left" },
           { to: "/posts/", label: "开发博客", position: "left" },
           {
-            href: "https://github.com/mcenahle",
-            label: "GitHub",
+            href: "https://github.com/mcenahle/mcenahle.dev/",
+            label: "本网站源代码",
             position: "right",
           },
         ],
@@ -145,7 +145,7 @@ const config = {
               },
               {
                 label: "GitHub",
-                href: "https://github.com/mcenahle",
+                href: "https://github.com",
               },
               {
                 label: "linux.do",
