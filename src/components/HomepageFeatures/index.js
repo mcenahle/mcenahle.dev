@@ -37,7 +37,12 @@ const FeatureList = [
     title: "最爱的计算机——网页前端和 Windows",
     Svg: require("@site/static/img/hero-4.svg").default,
     description: (
-      <p>网站建设：Cloudflare；操作系统和软件：Windows、VS Code。</p>
+      <p>
+        网站建设：Cloudflare；操作系统和软件：Windows、VS Code。但 Windows 是
+        <span class="emphasis">不得不用</span>，Linux 不怎么支持 .exe，macOS
+        又处处控制用户。并且微软又天天在 Minecraft
+        里面整活，本人已于2026年12月10日转移至泰拉瑞亚，并已开始新生存存档的游玩和反编译研究。
+      </p>
     ),
   },
 ];
