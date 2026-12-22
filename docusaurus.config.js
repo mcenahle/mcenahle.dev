@@ -97,6 +97,8 @@ const config = {
           }, */
           { to: "/my/", label: "关于我", position: "left" },
           { to: "/projects/", label: "作品展示", position: "left" },
+          { to: "/site-development/", label: "网站建设", position: "left" },
+          { to: "/signature/", label: "SSH Key", position: "left" },
           { to: "/posts/", label: "开发博客", position: "left" },
           {
             href: "https://github.com/mcenahle",
