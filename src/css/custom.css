@@ -43,6 +43,11 @@ button:focus {
   outline-offset: 0;
 }
 
+.emphasis {
+  text-emphasis: filled dot;
+  text-emphasis-position: under right;
+}
+
 .hero-buttons {
   display: flex;
   align-items: center;
