@@ -1,7 +1,9 @@
 {
-  "label": "Tutorial - Extras",
+  "label": "网站建设",
   "position": 3,
   "link": {
-    "type": "generated-index"
+    "slug": "/site-development/",
+    "type": "generated-index",
+    "description": "我的网站建设有关的文档。"
   }
 }
