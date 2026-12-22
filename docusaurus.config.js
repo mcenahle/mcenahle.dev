@@ -53,6 +53,7 @@ const config = {
           routeBasePath: "/",
         },
         blog: {
+          blogTitle: "开发博客",
           routeBasePath: "posts",
           showReadingTime: true,
           feedOptions: {
