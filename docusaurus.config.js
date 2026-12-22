@@ -56,6 +56,8 @@ const config = {
           blogTitle: "开发博客",
           routeBasePath: "posts",
           showReadingTime: true,
+          blogSidebarTitle: "所有开发博客文章",
+          blogSidebarCount: "ALL",
           feedOptions: {
             type: ["rss", "atom"],
             xslt: true,
