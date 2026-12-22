@@ -26,4 +26,14 @@
 统计:
   label: 统计
   permalink: /status/
-  description: Blog tag description
+  description: Status tag description
+
+小随笔:
+  label: 小随笔
+  permalink: /small-essay/
+  description: Small essay tag description
+
+域名注册:
+  label: 域名注册
+  permalink: /domain-registration/
+  description: Domain registration tag description
