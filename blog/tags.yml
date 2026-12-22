@@ -37,3 +37,13 @@
   label: 域名注册
   permalink: /domain-registration/
   description: Domain registration tag description
+
+计算机教育:
+  label: 计算机教育
+  permalink: /computer-education/
+  description: Computer education tag description
+
+域名管理:
+  label: 域名管理
+  permalink: /domain-management/
+  description: Domain management tag description
