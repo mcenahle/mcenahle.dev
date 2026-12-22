@@ -9,7 +9,7 @@ const FeatureList = [
     description: (
       <p>
         我是 mcenahle，喜欢代码生活，更喜欢开源软件，例如 Blender。我的电脑上的
-        vscode 发出的提交都会附带 SSH Key。
+        VS Code 发出的提交都会使用 SSH 密钥对 Git 提交进行签名。
       </p>
     ),
   },
@@ -19,7 +19,7 @@ const FeatureList = [
     description: (
       <p>
         建模和设计：Blender、Photoshop、Illustrator；影视：Premiere Pro、After
-        Effects；代码：GitHub、html、css、JavaScript、Python、markdown、pnpm。
+        Effects；代码：GitHub、Html、Css、JavaScript、Python、Markdown、pnpm。
       </p>
     ),
   },
