@@ -58,6 +58,7 @@ const config = {
           showReadingTime: true,
           blogSidebarTitle: "所有开发博客文章",
           blogSidebarCount: "ALL",
+          postsPerPage: 5,
           feedOptions: {
             type: ["rss", "atom"],
             xslt: true,
