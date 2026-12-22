@@ -3,7 +3,7 @@ mcenahle:
   title: A student web dev.
   url: https://hi.mcenahle.page
   email: hi@mcenahle.page
-  image_url: https://github.com/mcenahle.png
+  image_url: /img/github-profile.webp
   page:
     permalink: "/mcenahle/"
   socials:
