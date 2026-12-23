@@ -127,8 +127,8 @@ const config = {
             title: "网站开发和建设",
             items: [
               {
-                label: "站务文件",
-                to: "/site-affairs-documents/",
+                label: "我的 vibe coding 思想",
+                to: "/my-vibe-coding/",
               },
               {
                 label: "开发博客",
