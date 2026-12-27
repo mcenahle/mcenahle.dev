@@ -154,7 +154,7 @@ const config = {
             ],
           },
         ],
-        copyright: `Copyright © ${new Date().getFullYear()} mcenahle. Built with Docusaurus.`,
+        copyright: `Copyright © ${new Date().getFullYear()} mcenahle. Built with <a href="https://docusaurus.io" target="_blank"><u>Docusaurus</u></a>.`,
       },
       prism: {
         theme: prismThemes.github,
