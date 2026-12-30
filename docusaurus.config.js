@@ -46,6 +46,8 @@ const config = {
       {
         hashed: true,
         language: ["en", "zh"],
+        docsRouteBasePath: "/",
+        blogRouteBasePath: "/posts",
       },
     ],
   ],
