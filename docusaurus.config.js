@@ -40,6 +40,16 @@ const config = {
     locales: ["zh-Hans"],
   },
 
+  themes: [
+    [
+      require.resolve("@easyops-cn/docusaurus-search-local"),
+      {
+        hashed: true,
+        language: ["en", "zh"],
+      },
+    ],
+  ],
+
   presets: [
     [
       "classic",
