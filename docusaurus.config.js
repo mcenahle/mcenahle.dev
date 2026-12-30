@@ -160,13 +160,6 @@ const config = {
         theme: prismThemes.github,
         darkTheme: prismThemes.dracula,
       },
-      algolia: {
-        appId: "PMCQGOV65W",
-        apiKey: "016e2d49377d2aac341fa2151d4271bd",
-        indexName: "mcenahle-dev",
-        contextualSearch: true,
-        searchPagePath: "search",
-      },
     }),
 };
 
