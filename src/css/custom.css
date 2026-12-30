@@ -141,7 +141,7 @@ button:focus {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
-  gap: 0.375rem;
+  gap: 1.5rem;
   align-content: center;
   justify-content: center;
 }
