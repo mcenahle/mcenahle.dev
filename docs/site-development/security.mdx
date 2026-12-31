@@ -1,0 +1,35 @@
+---
+sidebar_position: 5
+slug: "/security/"
+---
+
+# 网站安全
+
+## 网站安全宣教横幅设计
+
+在之前的 [mcenahle.dev 网站](https://archive.www.mcenahle.dev/) 中，我设定了一个顶部横幅，主要是学习 [美国政府的顶部横幅](https://designsystem.digital.gov/components/banner/) 的。
+
+之前的横幅文案为：
+
+```txt
+本网站是 Mcenahle 网络生态系统的一部分。你是如何知道的？
+
+Mcenahle 网络生态系统
+此网站是 Mcenahle 网站生态系统（https://archive.www.mcenahle.dev/ecosystem/）的一部分，运行 mcenahle.dev\.page（https://mcenahle.page/）\.edu.pl（https://mcenahle.edu.pl/）等非商业性质网站（https://archive.www.mcenahle.dev/posts/20261013/）。
+
+安全连接
+由于 Google Registry 的策略（https://get.dev/），.dev 必须使用 HTTPS。HTTPS 有助于保护您与本网站之间的连接。
+```
+
+目前，我将其设定为——网站安全宣教横幅，并逐步推广到所有现行维护的 astro “手搓”网站。未来也将会推广到非“手搓”网站，例如开箱即用的 markdown 网站等，例如使用 [Docusaurus](https://docusaurus.io)、[Vitepress plume 主题](https://theme-plume.vuejs.press)、[Astro Starlight](https://starlight.astro.build/zh-cn/) 等技术搭建的网站。
+
+## 开发服务器不再默认监听所有网络接口
+
+随着本人即将参加上海师范大学的“专升本-转段考试”，后续将入学上海师范大学，未来学习和开发环境将转移到上海师范大学的校园网络环境。因此新网站的开发服务器，将不再默认监听所有网络接口；并将原先监听所有网络接口的配置撤销。例如：
+
+```diff title="/package.json"
+- "dev": "astro dev --host",
++ "dev": "astro dev",
+```
+
+至于为什么在现在的大专，敢这么写呢？因为没有校园网，只有连到我的手机热点，才可以上我的开发服务器。
