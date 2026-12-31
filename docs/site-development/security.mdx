@@ -23,6 +23,10 @@ Mcenahle 网络生态系统
 
 目前，我将其设定为——网站安全宣教横幅，并逐步推广到所有现行维护的 astro “手搓”网站。未来也将会推广到非“手搓”网站，例如开箱即用的 markdown 网站等，例如使用 [Docusaurus](https://docusaurus.io)、[Vitepress plume 主题](https://theme-plume.vuejs.press)、[Astro Starlight](https://starlight.astro.build/zh-cn/) 等技术搭建的网站。
 
+## HSTS 预加载
+
+本人现行的网站，如个人主页、个人开发者主页、学习教育用网站，选用的分别为 `mcenahle.page`，`mcenahle.dev` 和 `mcenahle.edu.pl`。其中，`.dev` 和 `.page` 已被 Google Registry 加入浏览器级 [HSTS](https://developer.mozilla.org/zh-CN/docs/Glossary/HSTS) 名单；`mcenahle.edu.pl` 由本人申请加入，并 [已获批准](https://hstspreload.org/api/v2/status?domain=mcenahle.edu.pl)。
+
 ## 开发服务器不再默认监听所有网络接口
 
 随着本人即将参加上海师范大学的“专升本-转段考试”，后续将入学上海师范大学，未来学习和开发环境将转移到上海师范大学的校园网络环境。因此新网站的开发服务器，将不再默认监听所有网络接口；并将原先监听所有网络接口的配置撤销。例如：
