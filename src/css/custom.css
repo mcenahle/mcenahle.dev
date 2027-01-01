@@ -90,6 +90,10 @@ body {
     sans-serif;
 }
 
+.no-underline {
+  text-decoration: none;
+}
+
 code {
   font-family: "JetBrainsMono-NL";
 }

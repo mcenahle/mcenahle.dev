@@ -166,7 +166,7 @@ const config = {
             ],
           },
         ],
-        copyright: `<a href="https://icp.gov.moe/20270443.html" target="_blank"><u>萌ICP备20270443号</u></a><br />Copyright © 2026-2027 mcenahle. Built with <a href="https://docusaurus.io" target="_blank"><u>Docusaurus</u></a>.`,
+        copyright: `<a href="https://icp.gov.moe/20270443.html" target="_blank" class="no-underline"><img src="/img/moeicp-logo.svg" alt="萌ICP备案徽标" />&nbsp;<u>萌ICP备20270443号</u></a><br />Copyright © 2026-2027 mcenahle. Built with <a href="https://docusaurus.io" target="_blank"><u>Docusaurus</u></a>.`,
       },
       prism: {
         theme: prismThemes.github,
