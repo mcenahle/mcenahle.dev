@@ -114,6 +114,11 @@ const config = {
           { to: "/my/", label: "关于我", position: "left" },
           { to: "/projects/", label: "作品展示", position: "left" },
           { to: "/site-development/", label: "网站建设", position: "left" },
+          {
+            to: "/contributing-community/",
+            label: "贡献社区",
+            position: "left",
+          },
           { to: "/signature/", label: "SSH Key", position: "left" },
           { to: "/posts/", label: "开发博客", position: "left" },
           {
@@ -145,6 +150,19 @@ const config = {
               {
                 label: "开发博客",
                 to: "/posts/",
+              },
+            ],
+          },
+          {
+            title: "贡献社区",
+            items: [
+              {
+                label: "提出的合并的 pr",
+                to: "/contributing-community/pr/",
+              },
+              {
+                label: "提出的采纳的 issues",
+                to: "/contributing-community/issue/",
               },
             ],
           },
