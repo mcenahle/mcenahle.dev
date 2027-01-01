@@ -74,8 +74,8 @@ export default function Home() {
           <p>后期完成了第一、第三项。第二项当时未完成。</p>
           <p>
             此 JavaScript 网页的链接为：
-            <a href="/html/%E8%8E%B7%E5%BE%97-dev-%E5%89%8D%E6%9C%80%E5%90%8E%E4%B8%80%E9%9A%BE/">
-              链接
+            <a href="/static/获得-dev-前最后一难.html">
+              <u>链接</u>
             </a>
           </p>
         </div>
